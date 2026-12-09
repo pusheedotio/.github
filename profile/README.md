@@ -72,8 +72,16 @@ Or call the [REST API](https://pushee.io/docs/rest-api) directly; the [OpenAPI s
 | n8n | [n8n-nodes-pushee](https://github.com/pusheedotio/n8n-nodes-pushee) | Community node `n8n-nodes-pushee` ¹ | Repository README |
 | Zapier | [pushee-zapier](https://github.com/pusheedotio/pushee-zapier) | Zapier app | Repository README |
 | AI agents (MCP) | — | Remote MCP server `https://pushee.io/mcp` (OAuth) | [AI agents](https://pushee.io/docs/ai-agents) |
+| Claude Code plugin | [pushee-claude-code](https://github.com/pusheedotio/pushee-claude-code) | `/plugin marketplace add pusheedotio/pushee-claude-code` | Repository README |
 
-Connect Claude Code in one line:
+Let Claude Code add push notifications to your app. The plugin brings the MCP server and an `add-push-notifications` skill:
+
+```
+/plugin marketplace add pusheedotio/pushee-claude-code
+/plugin install pushee@pushee
+```
+
+Or connect only the MCP server:
 
 ```sh
 claude mcp add --transport http pushee https://pushee.io/mcp
