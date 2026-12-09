@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/pusheedotio/.github/blob/main/SECURITY.md
+    about: Do not open an issue. Email security@pushee.io instead.
+  - name: Account, billing or dashboard help
+    url: https://pushee.io
+    about: Contact Pushee support for questions about your account, billing or the dashboard.
+  - name: Documentation
+    url: https://pushee.io/docs
+    about: Quickstarts, guides and the API reference.
