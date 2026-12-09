@@ -20,6 +20,17 @@
 
 ---
 
+## Start here
+
+| You want to… | Go to |
+|---|---|
+| Add push to an iOS or Android app | [pushee-swift](https://github.com/pusheedotio/pushee-swift) · [pushee-android](https://github.com/pusheedotio/pushee-android) |
+| Add push to a cross-platform app | [pushee-flutter](https://github.com/pusheedotio/pushee-flutter) · [pushee-react-native](https://github.com/pusheedotio/pushee-react-native) · [more SDKs](#app-sdks) |
+| Send pushes from your backend | [Server SDKs](#server-sdks) or the [REST API](https://pushee.io/docs/rest-api) |
+| Work from the terminal | [pushee-cli](https://github.com/pusheedotio/pushee-cli) |
+| Let Claude Code set it all up | [pushee-claude-code](https://github.com/pusheedotio/pushee-claude-code) |
+| Move over from OneSignal | [Migration guide](https://pushee.io/docs/migrating-from-onesignal) |
+
 ## What Pushee does
 
 - **Push delivery**: APNs and FCM with retries, throughput windows and provider-error handling; rich pushes with images and action buttons; web push and SMS.
