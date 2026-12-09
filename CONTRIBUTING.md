@@ -14,7 +14,7 @@ Open an issue in the repository of the SDK or tool you use, and include:
 - what you did, what you expected, and what happened
 - logs or a minimal reproduction, with keys, tokens and personal data removed
 
-Questions about your account, billing or the dashboard go to support through [pushee.io](https://pushee.io), not GitHub issues.
+Questions about your account, billing or the dashboard go to [support@pushee.io](mailto:support@pushee.io), not GitHub issues.
 
 ## Suggesting features
 

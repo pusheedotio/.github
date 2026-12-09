@@ -17,7 +17,7 @@ Open an issue in the repository of the SDK or tool you use. The [contributing gu
 
 ## Account, billing and dashboard questions
 
-Email [info@pixelandprocess.de](mailto:info@pixelandprocess.de). Include your organization or project name, but never a REST key (`sk_...`). GitHub issues are public, so don't use them for account matters.
+Email [support@pushee.io](mailto:support@pushee.io). Include your organization or project name, but never a REST key (`sk_...`). GitHub issues are public, so don't use them for account matters.
 
 ## Security and conduct
 
