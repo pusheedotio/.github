@@ -84,7 +84,7 @@ claude mcp add --transport http pushee https://pushee.io/mcp
 ## Contributing and security
 
 - Bugs and feature requests: open an issue in the matching SDK repository.
-- Security issues: please report privately via [pushee.io](https://pushee.io) instead of a public issue.
+- Security issues: please email [security@pushee.io](mailto:security@pushee.io) instead of opening a public issue.
 - All SDKs are MIT licensed.
 
 <p align="center"><sub>Pushee is made by Pixel &amp; Process UG (haftungsbeschränkt), Germany · <a href="https://pushee.io/imprint">Imprint</a> · <a href="https://pushee.io/privacy">Privacy</a></sub></p>
