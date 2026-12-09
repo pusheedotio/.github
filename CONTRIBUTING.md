@@ -37,4 +37,4 @@ By contributing, you agree that your contribution is licensed under the MIT Lice
 
 ## Conduct
 
-Be respectful and constructive. We may remove comments, issues or pull requests that are abusive or off-topic.
+Everyone taking part follows our [Code of Conduct](CODE_OF_CONDUCT.md).
