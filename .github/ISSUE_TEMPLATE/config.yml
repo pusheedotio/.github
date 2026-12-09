@@ -4,7 +4,7 @@ contact_links:
     url: https://github.com/pusheedotio/.github/blob/main/SECURITY.md
     about: Do not open an issue. Email security@pushee.io instead.
   - name: Account, billing or dashboard help
-    url: mailto:support@pushee.io
+    url: https://github.com/pusheedotio/.github/blob/main/SUPPORT.md
     about: Email support@pushee.io with questions about your account, billing or the dashboard.
   - name: Documentation
     url: https://pushee.io/docs
