@@ -10,7 +10,7 @@ Include what you can:
 - steps to reproduce, or a proof of concept
 - the impact you expect
 
-We will confirm receipt, keep you updated while we work on a fix, and credit you when it ships unless you prefer to stay anonymous.
+We will confirm receipt within 3 business days, keep you updated while we work on a fix, and credit you when it ships unless you prefer to stay anonymous.
 
 ## Scope
 
